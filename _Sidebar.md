@@ -1,0 +1,11 @@
+# Navigation
+- [[Home]]
+- [[Architecture]]
+- [[API]]
+- [[Configuration]]
+- [[Database]]
+- [[AI-and-Analysis]]
+- [[Real-time-Streaming]]
+- [[Notifications]]
+- [[Development]]
+- [[Testing-and-Quality]]
